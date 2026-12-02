@@ -1,17 +1,47 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m BOBR KURWA"></picture>
+# 👋 Hi, I'm Kerooksa (aka KiryxaTipa / Pidor)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="35.530%" alt=""></picture><a href="https://t.me/outfromtheeast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://x.com/Google"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="10.814%" alt="x"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="35.530%" alt=""></picture>
+### *Full-stack pro-maxxer, glimbabov enthusiast & professional repository breaker*
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+<img src="./assets/about-dark.svg" alt="About me" width="100%"/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+</div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+---
 
-<a href="https://github.com/KiryxaMeow?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
+### 🚀 About Me
 
-<a href="https://metawka.github.io/expressive-profile/?from=KiryxaMeow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+* 💻 Writing code that only works on my machine (and even then, barely)
+* 🔥 Professionally forking repositories (`dristotle/KiryxaMeow`, shoutout!)
+* 🗿 Practicing **Ben Hammouda Ale Pro Maxxing** on an industrial scale
+* 📉 Pushing straight to `main` with zero tests and zero regrets
 
+---
+
+### 📸 Core Inspirations & Vibe
+
+| Glim Babov | Jonathan Childers | Pro Maxxing Vibe |
+| :---: | :---: | :---: |
+| <img src="./glimbabov.webp" width="220"/> | <img src="./jonathan.jpg" width="220"/> | <img src="./photo_2026-11-16_22-21-20.png" width="220"/> |
+| *Absolute legend* | *Serious business* | *Peak performance* |
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Linux](https://shields.io)
+![Markdown](https://shields.io)
+
+---
+
+### 📫 Reach Out
+
+* **Aliases:** Kerooksa / KiryxaTipa
+* **Status:** 5 commits ahead, yet still miles behind common sense
+
+<div align="center">
+  <sub>Crafted by Kerooksa with zero tests 💀</sub>
 </div>
