@@ -1,10 +1,35 @@
 {
- "key": "a795ae79",
+ "key": "3dd30cda",
  "stars": 0,
- "contributions": 6,
- "repos": 1,
+ "contributions": 15,
+ "repos": 2,
  "followers": 0,
- "languages": [],
+ "languages": [
+  [
+   "C",
+   343260
+  ],
+  [
+   "Python",
+   8038
+  ],
+  [
+   "BitBake",
+   7844
+  ],
+  [
+   "DenizenScript",
+   3870
+  ],
+  [
+   "Assembly",
+   1636
+  ],
+  [
+   "ASL",
+   289
+  ]
+ ],
  "days": [
   [
    {
@@ -102,20 +127,33 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
  "all": [
+  {
+   "name": "begonia-UEFI",
+   "url": "https://github.com/KiryxaMeow/begonia-UEFI",
+   "text": "Mu-Silicium UEFI for begonia",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
   {
    "name": "KiryxaMeow",
    "url": "https://github.com/KiryxaMeow/KiryxaMeow",
