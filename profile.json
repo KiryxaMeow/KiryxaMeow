@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "KiryxaMeow",
-  "seed": "#233750",
+  "seed": "#5E3649",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
@@ -12,15 +12,14 @@
     "about",
     "stack",
     "projects",
-    "stats",
-    "wave",
     "buttons",
+    "wave",
+    "stats",
     "streak"
   ],
   "hidden": [
     "streak",
-    "stats",
-    "projects"
+    "stats"
   ],
   "hero": {
     "greeting": "Hi, I'm",
@@ -67,20 +66,12 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
             "icon": "brand:python",
             "label": "Python"
           },
           {
             "icon": "brand:cplusplus",
             "label": "C++"
-          },
-          {
-            "icon": "brand:javascript",
-            "label": "Java"
           },
           {
             "icon": "brand:kotlin",
@@ -100,10 +91,6 @@
             "label": "Git"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
-          },
-          {
             "icon": "brand:google",
             "label": "Pixel ROM Recovery"
           }
@@ -113,8 +100,8 @@
         "title": "Devices",
         "items": [
           {
-            "icon": "brand:apple",
-            "label": "iPhone 14 Pro"
+            "icon": "brand:google",
+            "label": "raven"
           },
           {
             "icon": "brand:xiaomi",
@@ -123,10 +110,6 @@
           {
             "icon": "brand:xiaomi",
             "label": "begonia"
-          },
-          {
-            "icon": "brand:google",
-            "label": "bluejay"
           }
         ]
       }
@@ -145,7 +128,7 @@
     "contributions": "Contributions this year",
     "repos": "Public repos",
     "followers": "Followers",
-    "calendar": "Last 21 days",
+    "calendar": "Last 20 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
     "showLanguages": true
@@ -160,7 +143,7 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/GeminiIsShit"
+        "url": "https://t.me/KiryxaMeow"
       },
       {
         "icon": "brand:x",
@@ -178,7 +161,14 @@
         "label": "All repositories",
         "url": "",
         "style": "tonal"
+      },
+      {
+        "icon": "brand:xiaomi",
+        "label": "begonia-UEFI",
+        "url": "https://github.com/KiryxaMeow/begonia-UEFI",
+        "style": "tonal"
       }
-    ]
+    ],
+    "card": false
   }
 }
