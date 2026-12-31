@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "KiryxaMeow",
-  "seed": "#5E3649",
+  "seed": "#5C7CFF",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
@@ -12,8 +12,8 @@
     "about",
     "stack",
     "projects",
-    "buttons",
     "wave",
+    "buttons",
     "stats",
     "streak"
   ],
